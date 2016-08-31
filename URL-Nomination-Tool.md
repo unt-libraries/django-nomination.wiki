@@ -1,0 +1,1 @@
+This is the wiki for django-nomination, the Django-based URL Nomination Tool.
